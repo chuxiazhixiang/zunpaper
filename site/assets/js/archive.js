@@ -1,6 +1,6 @@
 // Archive page: pick a day, list papers from that day.
 
-import { Theme } from './storage.js?v=f7d4dc4a';
+import { Theme } from './storage.js?v=b97f8b43';
 import {
   pickCover,
   loadPalettes,
@@ -11,8 +11,8 @@ import {
   attachSearchRedirect,
   showToast,
   fetchJSON,
-} from './utils.js?v=f7d4dc4a';
-import { chipRowsHTML, videoBadgeHTML } from './feed.js?v=f7d4dc4a';
+} from './utils.js?v=b97f8b43';
+import { chipRowsHTML, videoBadgeHTML } from './feed.js?v=b97f8b43';
 
 let _palettes = [];
 
