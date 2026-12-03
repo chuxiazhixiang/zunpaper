@@ -1,0 +1,83 @@
+{
+  "id": "arxiv-2612-01882",
+  "source": "arxiv",
+  "title": "Diagnosing and Characterizing Actuator Latency and Estimation Mismatch in Low-Cost Servo-Actuated Quadruped Locomotion",
+  "title_zh": "Diagnosing and Characterizing Actuator Latency and Estimation Mismatch in Low-Cost Servo-Actuated Quadruped Locomotion",
+  "abstract": "Moving a simulation-trained quadruped policy onto a low-cost robot exposes timing and estimation mismatches all along the command-to-foot chain. On the Hiwonder ROSpug, an STM32 co-processor serves only one servo read per request (about 20~ms each, 240~ms for 12 joints), so our 20~Hz (50~ms) controller has to walk open-loop on a software observer. Swapping the nominal 40~ms first-order filter for an unshifted second-order observer halves benchtop prediction error, yet 36 runway trials ($N=4$ seeds) show no statistically detectable gain. We audit the full pipeline to find out why. Direct SDK step tests ($N=480$) reveal an interval-censored pre-motion wait of about 46~ms inside the STM32-to-servo path. At matched voltage, standing load leaves initial timing unchanged ($p=0.892$) but slows the completed 50\\% rise by 27.7~ms ($p=0.015$, excluding 9 stalled lifts). Re-scoring 40~Hz bench traces at the instant the policy actually observes the joints, 50~ms after the previous command, exposes a phase-alignment trap: a second-order filter fitted to immediate polls (+14~ms) double-counts the 50~ms tick and trails the nominal filter when unloaded on three of four calves, while under load both sit within 0.02$^\\circ$--0.42$^\\circ$ of each other, far inside the 3$^\\circ$ to 5$^\\circ$ linkage play. At 20~Hz, second-order poles on the fast calves are also poorly identifiable because motor lag settles within one zero-order-hold tick; polling at about 40~Hz within each step resolves them. Runway audits further show 84\\%--86\\% rear-clamp pinning and wide between-seed variance. A counterbalanced ABBA follow-up with widened rear bounds, a corrected back-right curve, post-clamp observer input and rotated IMU axes still finds no detectable observer advantage ($p=0.44$--$0.92$) and reveals degraded attitude under untrimmed swing.",
+  "abstract_zh": "Moving a simulation-trained quadruped policy onto a low-cost robot exposes timing and estimation mismatches all along the command-to-foot chain. On the Hiwonder ROSpug, an STM32 co-processor serves only one servo read per request (about 20~ms each, 240~ms for 12 joints), so our 20~Hz (50~ms) controller has to walk open-loop on a software observer. Swapping the nominal 40~ms first-order filter for an unshifted second-order observer halves benchtop prediction error, yet 36 runway trials ($N=4$ seeds) show no statistically detectable gain. We audit the full pipeline to find out why. Direct SDK step tests ($N=480$) reveal an interval-censored pre-motion wait of about 46~ms inside the STM32-to-servo path. At matched voltage, standing load leaves initial timing unchanged ($p=0.892$) but slows the completed 50\\% rise by 27.7~ms ($p=0.015$, excluding 9 stalled lifts). Re-scoring 40~Hz bench traces at the instant the policy actually observes the joints, 50~ms after the previous command, exposes a phase-alignment trap: a second-order filter fitted to immediate polls (+14~ms) double-counts the 50~ms tick and trails the nominal filter when unloaded on three of four calves, while under load both sit within 0.02$^circ$--0.42$^circ$ of each other, far inside the 3$^circ$ to 5$^circ$ linkage play. At 20~Hz, second-order poles on the fast calves are also poorly identifiable because motor lag settles within one zero-order-hold tick; polling at about 40~Hz within each step resolves them. Runway audits further show 84\\%--86\\% rear-clamp pinning and wide between-seed variance. A counterbalanced ABBA follow-up with widened rear bounds, a corrected back-right curve, post-clamp observer input and rotated IMU axes still finds no detectable observer advantage ($p=0.44$--$0.92$) and reveals degraded attitude under untrimmed swing.",
+  "tldr_zh": "Moving a simulation-trained quadruped policy onto a low-cost",
+  "cover_zh": "Moving a simulation-trained quadruped policy onto a low-cost",
+  "authors": [
+    {
+      "name": "Chaitanya Parate",
+      "affiliation": ""
+    },
+    {
+      "name": "Akash Kumar",
+      "affiliation": ""
+    },
+    {
+      "name": "Jagadeesh Kadiyam",
+      "affiliation": ""
+    }
+  ],
+  "primary_category": "cs.RO",
+  "categories": [
+    "cs.RO"
+  ],
+  "published": "2026-12-01",
+  "updated": "2026-12-01",
+  "arxiv_id": "2612.01882",
+  "pdf_url": "https://arxiv.org/pdf/2612.01882v1",
+  "abs_url": "http://arxiv.org/abs/2612.01882v1",
+  "venue": "",
+  "venue_announced": "",
+  "cover_image": "assets/img/covers/arxiv-2612-01882.jpg",
+  "preview_pages": [
+    "assets/img/covers/arxiv-2612-01882-p2.jpg"
+  ],
+  "channels": [
+    "locomotion"
+  ],
+  "badges": [
+    {
+      "kind": "fresh",
+      "label": "⚡ 新鲜出炉"
+    }
+  ],
+  "related_links": [],
+  "page_count": 9,
+  "source_tags": [],
+  "score": 19,
+  "score_breakdown": [
+    {
+      "id": "keyword_density",
+      "label": "关键词命中密集",
+      "points": 6,
+      "hint": "频道关键词命中 2 个（locomotion、quadruped）"
+    },
+    {
+      "id": "freshness",
+      "label": "刚出锅 (≤2 天)",
+      "points": 10,
+      "hint": "投递于 2 天前"
+    },
+    {
+      "id": "longer_paper",
+      "label": "成型 paper (≥4 页)",
+      "points": 3,
+      "hint": "PDF 9 页"
+    }
+  ],
+  "judge": {},
+  "institutions": [],
+  "method_tags": [],
+  "platform": [],
+  "sim_stack": [],
+  "method_family": "",
+  "real_robot": "",
+  "training_summary": "",
+  "demo_videos": [],
+  "github": {},
+  "note": ""
+}
