@@ -3,7 +3,7 @@
   "source": "github",
   "title": "Noietch/EVA-CLIENT",
   "title_zh": "Noietch/EVA-CLIENT",
-  "abstract": "EVA-Client: A Unified Framework for Deployment, Evaluation, and Data Collection on Real Robots\n\n中文 &nbsp;｜&nbsp; English 📖 English Documentation &nbsp;｜&nbsp; 📖 中文文档 &nbsp;｜&nbsp; 📄 Technical Report &nbsp;｜&nbsp; 🌐 Project Page > ⭐ If EVA-Client helps you, please click the \"Star\" button in the upper right corner. It keeps us going! ## 📝 Introduction EVA-Client is a unified framework for **deployment, evaluation, and data collection on real robots**. One policy, any robot: debug, record, evaluate, and visualize, all from a single browser console or headless from the command line. ## ✨ Key Features - **🚀 One-command Deployment**: A `.py` config brings up a real-robot closed loop: transport ([ROS 1](https://github.com/ros/ros) / [ROS 2](https://github.com/ros2/ros2) / [ZeroMQ](https://github.com/zeromq/pyzmq) / offline dataset) → policy backend → inference strategy (sync / [async](https://github.com/OpenDriveLab/kai0#train-deploy-alignment) / naive / [ACT-ensemble](https://github.com/tonyzhaozh/act) / RTC) with live latency compensation. - **🤖 Robot Zoo**: 8 robots supported out of the box, in joint space or EEF space (PyRoki IK), selected and brought up from the DEVICE tab. Fake mode lets you try everything without hardware. - **🧠 Multiple Policy Backends**: [OpenPI](https://github.com/Physical-Intelligence/openpi), [OpenPI-RTC](https://www.pi.website/research/real_time_chunking), [StarVLA](https://github.com/starVLA/starVLA), [GR00T](https://github.com/Nvidia/Isaac-GR00T), [XPolicyLab](https://github.com/XPolicyLab/XPolicyLab), plus mock and replay backends for debugging. - **📊 Real-robot Evaluation**: Multi-checkpoint sweeps on task sets with milestones and per-attempt records. Every rollout captures camera video, a 3D URDF scene, per-dimension state charts, and milestone scores, then replays in sync in the RESULT tab. - **🎥 Data Collection**: Teleop (including WebXR VR controllers) straight into [LeRobot](https://github.com/huggingface/lerobot) episodes, with a background saver, camera health checks, in-tab QC replay, and export to LeRobot v3.0, MCAP, and HDF",
+  "abstract": "EVA-Client: A Unified Framework for Deployment, Evaluation, and Data Collection on Real Robots\n\n中文 &nbsp;｜&nbsp; English 📖 English Documentation &nbsp;｜&nbsp; 📖 中文文档 &nbsp;｜&nbsp; 📄 Technical Report &nbsp;｜&nbsp; 🌐 Project Page > ⭐ If EVA-Client helps you, please click the \"Star\" button in the upper right corner. It keeps us going! ## 📝 Introduction EVA-Client is a unified framework for **deployment, evaluation, and data collection on real robots**. One policy, any robot: debug, record, evaluate, and visualize, all from a single browser console or headless from the command line. https://github.com/user-attachments/assets/09cf8c98-396d-45d0-bd38-8603412ec3c2 [Watch the demo in 1080p (MP4)](https://noietch.github.io/projects/eva-client/media/overview.mp4) ## ✨ Key Features - **🚀 One-command Deployment**: A `.py` config brings up a real-robot closed loop: transport ([ROS 1](https://github.com/ros/ros) / [ROS 2](https://github.com/ros2/ros2) / [ZeroMQ](https://github.com/zeromq/pyzmq) / offline dataset) → policy backend → inference strategy (sync / [async](https://github.com/OpenDriveLab/kai0#train-deploy-alignment) / naive / [ACT-ensemble](https://github.com/tonyzhaozh/act) / RTC) with live latency compensation. - **🤖 Robot Zoo**: 8 robots supported out of the box, in joint space or EEF space (PyRoki IK), selected and brought up from the DEVICE tab. Fake mode lets you try everything without hardware. - **🧠 Multiple Policy Backends**: [OpenPI](https://github.com/Physical-Intelligence/openpi), [OpenPI-RTC](https://www.pi.website/research/real_time_chunking), [StarVLA](https://github.com/starVLA/starVLA), [GR00T](https://github.com/Nvidia/Isaac-GR00T), [XPolicyLab](https://github.com/XPolicyLab/XPolicyLab), plus mock and replay backends for debugging. - **📊 Real-robot Evaluation**: Multi-checkpoint sweeps on task sets with milestones and per-attempt records. Every rollout captures camera video, a 3D URDF scene, per-dimension state charts, and milestone scores, then replays in sync in the RESULT tab. - **🎥 Data Collection**: Teleop (including WebXR VR controllers) st",
   "abstract_zh": "EVA-Client：面向真实机器人的部署、评估与数据收集统一框架。一个策略，适配任意机器人——流畅的一体化真实机器人技术栈。在浏览器中完成调试、记录、评估与可视化。EVA-Client 从浏览器端到端驱动 AgileX 双臂机械臂——遥操作 → 记录 → π₀ 检查点 → 流畅异步部署。真实硬件，非渲染。快速跳转：最新动态 · 你将获得 · 机器人库 · 协议 · 架构 · 文档 · 路线图 · 引用 --- ## 🔥 最新动态！ * **[2026-08-28] EVA-Client 0.2.0** EVA-Client 现已支持基于 WebXR 的 VR 控制器遥操作、ARX X5 硬件、双 YAM 主从数据收集、导出至 LeRobot v3.0、MCAP 和 HDF5，以及多个编码智能体技能，用于添加机器人、标定相机和调试机器人 SDK。 * **[2026-08-28] EVA-MHS 预览版。** 受 Anthropic 的 [模型硬件标准（MHS）研究预览](https://www.anthropic.com/news/model-hardware-standard-research-preview) 启发，EVA-MHS 探索了一种面向机器人学的 MHS 风格智能体到硬件接口。其 MCP 服务允许编码智能体检查运行时状态、调用策略模型并直接控制机器人。EVA-MHS 已在 `dev/mcp_preview` 分支上提供，并将在未来更新中正式发布。 * **[2026-07-22] 全新 RL 工作区。** EVA-Client 现已支持策略推演期间的人类在环（HIL）干预和实时价值曲线可视化。参见 [RL 工作区与 HIL 干预演示](./docs/console.md#rl-workspace-and-hil-intervention)。 * **[2026-07-18] 无头 CLI + ZMQ 控制通道。** 无需浏览器，通过单个 `.py` 配置文件驱动完整的部署/评估/RL/收集循环——每个控制台按钮（包括 HIL 接管）都镜像到 ZMQ 套接字上。参见 [`docs/console.md`](./docs/console.md) 和 [`docs/control-channel.md`](./docs/control-channel.md)。 * **[2026-07-03] EVA-Client 开源！** * **[2026-07-03] 论文、文档和项目页面已上线！** 阅读 [技术报告]",
   "tldr_zh": "EVA-Client 统一真实机器人部署、评估与数据收集，支持浏览器操作。",
   "cover_zh": "一个策略驾驭任意机器人｜浏览器里搞定部署评估数据收集",
@@ -16,7 +16,7 @@
   "primary_category": "",
   "categories": [],
   "published": "",
-  "updated": "2026-11-17",
+  "updated": "2026-12-02",
   "arxiv_id": "",
   "pdf_url": "",
   "abs_url": "https://github.com/Noietch/EVA-CLIENT",
@@ -39,7 +39,7 @@
       "id": "github_stars",
       "label": "GitHub 热度",
       "points": 51,
-      "hint": "⭐ 340"
+      "hint": "⭐ 343"
     }
   ],
   "judge": {
@@ -62,9 +62,9 @@
   "github": {
     "owner": "Noietch",
     "repo": "EVA-CLIENT",
-    "stars": 340,
+    "stars": 343,
     "language": "Python",
-    "pushed_at": "2026-11-17",
+    "pushed_at": "2026-12-02",
     "created_at": "2026-07-02",
     "topics": [
       "agent",
