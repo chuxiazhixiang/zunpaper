@@ -1,0 +1,80 @@
+{
+  "id": "arxiv-2612-13120",
+  "source": "arxiv",
+  "title": "vla-hip: Real-Time Vision-Language-Action Inference on an AMD APU with HIP Kernels and Reference-Gated Numerics",
+  "title_zh": "vla-hip: Real-Time Vision-Language-Action Inference on an AMD APU with HIP Kernels and Reference-Gated Numerics",
+  "abstract": "Vision-language-action (VLA) policies are deployed on small computers next to the robot, where their inference latency sets the control rate. Optimized VLA inference exists for NVIDIA GPUs and for CPUs, but on AMD hardware only generic compilation is available, and a recent benchmark on an AMD Ryzen AI Max+ 395 finds no fused kernels or low-bit paths for VLAs there. We present vla-hip, a single HIP inference engine that runs eleven open policies on the Radeon 8060S integrated GPU of that chip (gfx1151): SmolVLA, pi0.5, GR00T N1.7, VLA-JEPA, TurboVLA, VLA-Adapter, Xiaomi-Robotics-0 and -1, LingBot-VLA-V2, X-VLA, and the world-action model LingBot-VA. Every model is gated numerically against an independent CPU reference (action cosine at least 0.9999 for the models with a C++ reference), every release is checked bit for bit against the previous one, and every model runs in a simulated closed loop, where its task success matches the reference engine's. vla-hip is 7.9 to 22.7 times faster than the CPU reference engines, 2.4 to 8.1 times faster than vla.cpp's own ROCm backend, 1.7 to 3.7 times faster than the best PyTorch configuration on the same GPU, and uses 3 to 13 times less energy per inference than vla.cpp's engines. In a GEAR-SONIC whole-body stack on a simulated Unitree G1, the same GR00T N1.7 checkpoint runs at half the observation-to-action latency of a PyTorch ROCm path on this chip (approximately 65 ms against 123 ms at 5 Hz), holds that margin for thirty minutes, and leaves the 1 kHz bus and 50 Hz decoder their own cores. An ablation shows that the gain comes from GEMM and attention kernels shaped for the few-row matrices of a VLA call, not from launch overhead: graph capture changes latency by at most 2%. The code, the gates and every measurement script are open source.",
+  "abstract_zh": "Vision-language-action (VLA) policies are deployed on small computers next to the robot, where their inference latency sets the control rate. Optimized VLA inference exists for NVIDIA GPUs and for CPUs, but on AMD hardware only generic compilation is available, and a recent benchmark on an AMD Ryzen AI Max+ 395 finds no fused kernels or low-bit paths for VLAs there. We present vla-hip, a single HIP inference engine that runs eleven open policies on the Radeon 8060S integrated GPU of that chip (gfx1151): SmolVLA, pi0.5, GR00T N1.7, VLA-JEPA, TurboVLA, VLA-Adapter, Xiaomi-Robotics-0 and -1, LingBot-VLA-V2, X-VLA, and the world-action model LingBot-VA. Every model is gated numerically against an independent CPU reference (action cosine at least 0.9999 for the models with a C++ reference), every release is checked bit for bit against the previous one, and every model runs in a simulated closed loop, where its task success matches the reference engine's. vla-hip is 7.9 to 22.7 times faster than the CPU reference engines, 2.4 to 8.1 times faster than vla.cpp's own ROCm backend, 1.7 to 3.7 times faster than the best PyTorch configuration on the same GPU, and uses 3 to 13 times less energy per inference than vla.cpp's engines. In a GEAR-SONIC whole-body stack on a simulated Unitree G1, the same GR00T N1.7 checkpoint runs at half the observation-to-action latency of a PyTorch ROCm path on this chip (approximately 65 ms against 123 ms at 5 Hz), holds that margin for thirty minutes, and leaves the 1 kHz bus and 50 Hz decoder their own cores. An ablation shows that the gain comes from GEMM and attention kernels shaped for the few-row matrices of a VLA call, not from launch overhead: graph capture changes latency by at most 2%. The code, the gates and every measurement script are open source.",
+  "tldr_zh": "Vision-language-action (VLA) policies are deployed on small",
+  "cover_zh": "Vision-language-action (VLA) policies are deployed on small",
+  "authors": [
+    {
+      "name": "Alex He",
+      "affiliation": ""
+    },
+    {
+      "name": "Andy Luo",
+      "affiliation": ""
+    }
+  ],
+  "primary_category": "cs.RO",
+  "categories": [
+    "cs.RO",
+    "cs.PF"
+  ],
+  "published": "2026-12-08",
+  "updated": "2026-12-08",
+  "arxiv_id": "2612.13120",
+  "pdf_url": "https://arxiv.org/pdf/2612.13120v1",
+  "abs_url": "http://arxiv.org/abs/2612.13120v1",
+  "venue": "",
+  "venue_announced": "",
+  "cover_image": "assets/img/covers/arxiv-2612-13120.jpg",
+  "preview_pages": [
+    "assets/img/covers/arxiv-2612-13120-p2.jpg"
+  ],
+  "channels": [
+    "manipulation"
+  ],
+  "badges": [
+    {
+      "kind": "fresh",
+      "label": "⚡ 新鲜出炉"
+    }
+  ],
+  "related_links": [],
+  "page_count": 16,
+  "source_tags": [],
+  "score": 16,
+  "score_breakdown": [
+    {
+      "id": "keyword_density",
+      "label": "关键词命中密集",
+      "points": 3,
+      "hint": "频道关键词命中 1 个（vision-language-action）"
+    },
+    {
+      "id": "freshness",
+      "label": "刚出锅 (≤2 天)",
+      "points": 10,
+      "hint": "投递于 1 天前"
+    },
+    {
+      "id": "longer_paper",
+      "label": "成型 paper (≥4 页)",
+      "points": 3,
+      "hint": "PDF 16 页"
+    }
+  ],
+  "judge": {},
+  "institutions": [],
+  "method_tags": [],
+  "platform": [],
+  "sim_stack": [],
+  "method_family": "",
+  "real_robot": "",
+  "training_summary": "",
+  "demo_videos": [],
+  "github": {},
+  "note": ""
+}
