@@ -3,7 +3,7 @@
   "source": "github",
   "title": "leggedrobotics/robotic_world_model",
   "title_zh": "leggedrobotics/robotic_world_model",
-  "abstract": "Repository for our papers: Robotic World Model: A Neural Network Simulator for Robust Policy Optimization in Robotics and Uncertainty-Aware Robotic World Model Makes Offline Model-Based Reinforcement Learning Work on Real Robots\n\n# Robotic World Model Extension for Isaac Lab [ ](https://docs.omniverse.nvidia.com/isaacsim/latest/overview.html) [ ](https://isaac-sim.github.io/IsaacLab) [ ](https://docs.python.org/3/whatsnew/3.10.html) [ ](https://releases.ubuntu.com/20.04/) [ ](https://www.microsoft.com/en-us/) [ ](https://pre-commit.com/) [ ](https://opensource.org/license/mit) ## Overview This repository extends [**Isaac Lab**](https://github.com/isaac-sim/IsaacLab) with environments and training pipelines for - [**Robotic World Model (RWM)**](https://sites.google.com/view/roboticworldmodel/home), - [**Uncertainty-Aware Robotic World Model (RWM-U)**](https://sites.google.com/view/uncertainty-aware-rwm), and related model-based reinforcement learning methods. It enables: - joint training of policies and neural dynamics models in Isaac Lab (online), - training of policies with learned neural network dynamics without any simulator (offline), - evaluation of model-based vs. model-free policies, - visualization of autoregressive imagination rollouts from learned dynamics, - visualization of trained policies in Isaac Lab. **Paper**: [Robotic World Model: A Neural Network Simulator for Robust Policy Optimization in Robotics](https://arxiv.org/abs/2501.10100) **Project Page**: [https://sites.google.com/view/roboticworldmodel](https://sites.google.com/view/roboticworldmodel) **Paper**: [Uncertainty-Aware Robotic World Model Makes Offline Model-Based Reinforcement Learning Work on Real Robots](https://arxiv.org/abs/2504.16680) **Project Page**: [https://sites.google.com/view/uncertainty-aware-rwm](https://sites.google.com/view/uncertainty-aware-rwm) **Authors**: [Chenhao Li](https://breadli428.github.io/), [Andreas Krause](https://las.inf.ethz.ch/krausea), [Marco Hutter](https://rsl.ethz.ch/the-lab/people/person-detail.MTIxOTEx.TGlzdC8yNDQxLC0xNDI1MTk1NzM1.html) **Affiliation**: [ETH AI Center](https://ai.ethz.ch/), [Learning & Adaptive Systems Group](https://las.inf.ethz.ch/) and [Robotic Systems Lab",
+  "abstract": "Repository for our papers: Robotic World Model: A Neural Network Simulator for Robust Policy Optimization in Robotics and Uncertainty-Aware Robotic World Model Makes Offline Model-Based Reinforcement Learning Work on Real Robots\n\n# Robotic World Model [ ](https://isaac-sim.github.io/IsaacLab) [ -silver.svg)](https://docs.isaacsim.omniverse.nvidia.com/latest/index.html) [ ](https://docs.python.org/3/whatsnew/3.12.html) [ ](https://releases.ubuntu.com/22.04/) [ ](https://pre-commit.com/) [ ](https://opensource.org/licenses/BSD-3-Clause) Model-based reinforcement learning for legged locomotion with [Isaac Lab](https://github.com/isaac-sim/IsaacLab) and [RSL-RL](https://github.com/leggedrobotics/rsl_rl). A recurrent world model learns the dynamics of the robot, and the policy is optimized with PPO on rollouts imagined by that model. Robotic World Model (RWM) Uncertainty-Aware Robotic World Model (RWM-U) From the paper: imagination, ground truth and hardware deployment. From the paper: hardware deployment of policies learned offline. Online. The world model is learned from the interaction of the robot, and the policy is optimized on its rollouts together with imagined ones (MBPO-PPO). Offline. The imagined rewards are penalized with the epistemic uncertainty of a world model ensemble, and the policy is optimized from a fixed dataset without any interaction (MOPO-PPO). Paper · Project page Paper · Project page ## News - **2026-12-07:** Released v2.0 for Isaac Lab 3.1 and RSL-RL 6. The version for Isaac Lab 2.2 is tagged v1.0 and kept on the `legacy` branch. - **2025-11-24:** Initial release. ## Overview The two methods differ in where the world model gets its data. The grey tags name the code that implements each step: The learning algorithm (`MBPOPPO` and `RecurrentDynamics`) lives in `rsl_rl_rwm`, a fork of RSL-RL. This project holds the Isaac Lab tasks, the imagined task and the configurations for ANYmal D and Unitree G1. It registers three tasks per robot, where ` ` is `AnymalD` or `G1`: | Task | Purpose | |---|---| | `RoboticWorldModel-Velocity-Flat- -WorldModel` | Phase 1: PPO on flat terrain with 4096 simulated robots; the world model is fitted to their experience. | | `RoboticWorldModel-Ve",
   "abstract_zh": "本仓库扩展了Isaac Lab，提供了环境和训练流程，用于Robotic World Model (RWM)和Uncertainty-Aware Robotic World Model (RWM-U)及相关基于模型的强化学习方法。它支持：在Isaac Lab中联合训练策略和神经动力学模型（在线）；仅使用学习到的神经网络动力学训练策略，无需任何模拟器（离线）；评估基于模型与无模型策略；可视化从学习到的动力学中生成的自主想象轨迹；以及在Isaac Lab中可视化训练好的策略。",
   "tldr_zh": "一个扩展Isaac Lab的仓库，支持在线和离线训练基于模型的强化学习策略。",
   "cover_zh": "告别模拟器｜这个神经网络世界模型让机器人离线训练也能成功",
@@ -16,7 +16,7 @@
   "primary_category": "",
   "categories": [],
   "published": "",
-  "updated": "2026-10-29",
+  "updated": "2026-12-07",
   "arxiv_id": "",
   "pdf_url": "",
   "abs_url": "https://github.com/leggedrobotics/robotic_world_model",
@@ -33,13 +33,13 @@
   "source_tags": [
     "github"
   ],
-  "score": 57,
+  "score": 58,
   "score_breakdown": [
     {
       "id": "github_stars",
       "label": "GitHub 热度",
-      "points": 57,
-      "hint": "⭐ 746"
+      "points": 58,
+      "hint": "⭐ 785"
     }
   ],
   "judge": {
@@ -62,9 +62,9 @@
   "github": {
     "owner": "leggedrobotics",
     "repo": "robotic_world_model",
-    "stars": 746,
+    "stars": 785,
     "language": "Python",
-    "pushed_at": "2026-10-29",
+    "pushed_at": "2026-12-07",
     "created_at": "2025-11-24",
     "topics": [],
     "archived": false
