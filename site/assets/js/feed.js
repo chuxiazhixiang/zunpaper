@@ -6,7 +6,7 @@
 // 把页面塞爆。
 // before the user hits the bottom.
 
-import { Favorites, Curated, Reads, Theme } from './storage.js?v=ea36244d';
+import { Favorites, Curated, Reads, Theme } from './storage.js?v=6d2fa454';
 import {
   pickCover,
   loadPalettes,
@@ -18,7 +18,7 @@ import {
   HEART_SVG_FILL,
   showToast,
   fetchJSON,
-} from './utils.js?v=ea36244d';
+} from './utils.js?v=6d2fa454';
 
 const STATE = {
   channels: [],
